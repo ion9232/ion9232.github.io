@@ -1,0 +1,1020 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑光网网站_摄影师作品展示平台_摄影行业资讯</title>
+<meta name="description" content="黑光网网站是面向摄影师与摄影爱好者的作品展示与行业资讯平台，汇集人像、婚纱、商业摄影佳作，提供摄影师入驻、作品发布与器材资讯服务。">
+<meta name="keywords" content="黑光网网站,摄影师作品展示,摄影行业资讯,人像摄影,婚纱摄影,商业摄影">
+<meta name="author" content="黑光网网站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="黑光网网站_摄影师作品展示平台_摄影行业资讯">
+<meta property="og:description" content="黑光网网站是面向摄影师与摄影爱好者的作品展示与行业资讯平台，汇集人像、婚纱、商业摄影佳作。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑光网网站",
+  "url": "https://www.example.com/",
+  "description": "黑光网网站是面向摄影师与摄影爱好者的作品展示与行业资讯平台",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑光网网站",
+    "url": "https://www.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1e4fd8;
+  --brand-dark:#143382;
+  --brand-soft:#e6ecfd;
+  --accent:#f0762b;
+  --accent-soft:#fdece1;
+  --ink:#141b2d;
+  --ink-2:#3c4560;
+  --ink-3:#68718a;
+  --line:#dfe3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,27,45,.08);
+  --shadow-lg:0 16px 44px rgba(20,27,45,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,4vw,28px)}
+section{scroll-margin-top:82px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:16px;justify-content:space-between;min-height:64px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.13rem;color:var(--ink);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#5c86f5);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:8px 11px;cursor:pointer;color:var(--ink);
+  font-size:.95rem;font-weight:600;
+}
+.nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.nav a{
+  padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand-dark)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:4px 6px 4px 12px}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.92rem;color:var(--ink);
+  width:clamp(110px,16vw,190px);font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;padding:6px 12px;
+  cursor:pointer;font-size:.88rem;font-weight:600;font-family:inherit;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.btn{
+  display:inline-block;border:0;border-radius:11px;padding:11px 20px;font-size:.95rem;
+  font-weight:700;cursor:pointer;font-family:inherit;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(30,79,216,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#d7641f;color:#fff;transform:translateY(-2px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#101a38 0%,#1b3a86 48%,#2c63c8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(240,118,43,.35),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(92,134,245,.42),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(40px,6vw,84px) 0}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#e8eeff;border-radius:999px;padding:5px 14px;font-size:.82rem;font-weight:600;margin-bottom:16px;
+}
+.hero h1{font-size:clamp(1.75rem,4.1vw,2.85rem);letter-spacing:.5px;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:#ffd0ad}
+.hero p{color:#d5defa;font-size:clamp(.95rem,1.2vw,1.06rem);max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero-metrics{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,34px);margin-top:30px;border-top:1px solid rgba(255,255,255,.18);padding-top:20px}
+.hero-metrics div strong{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:#fff}
+.hero-metrics div span{font-size:.84rem;color:#b9c7ee}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:16px;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.86rem;color:#c8d5f6;margin-top:10px}
+
+/* generic section */
+.section{padding:clamp(42px,6vw,80px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(22px,3vw,36px)}
+.eyebrow{display:inline-block;color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;margin-bottom:8px}
+.section-head p{color:var(--ink-3);margin:0}
+.bg-white{background:var(--card)}
+
+/* grid cards */
+.grid{display:grid;gap:clamp(14px,2vw,22px)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d5f7}
+.card-media{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e8ecf6}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:12px;top:12px;background:rgba(20,27,45,.72);color:#fff;
+  font-size:.75rem;padding:4px 10px;border-radius:999px;font-weight:600;backdrop-filter:blur(4px);
+}
+.card-body{padding:16px 17px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;color:var(--ink-3);font-size:.9rem;flex:1}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--ink-3);margin-top:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{background:var(--brand-soft);color:var(--brand-dark);border-radius:7px;padding:3px 9px;font-size:.78rem;font-weight:600}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 16px;
+  font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--ink-3);font-size:.95rem;padding:14px 0;display:none}
+
+/* news list */
+.news-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(18px,3vw,34px)}
+.news-main{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.news-main .inner{padding:20px 22px 24px}
+.news-main h3{font-size:clamp(1.15rem,1.9vw,1.4rem)}
+.news-list{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+  display:grid;grid-template-columns:auto 1fr;gap:12px;transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#c9d5f7;transform:translateX(3px)}
+.news-item time{color:var(--accent);font-weight:800;font-size:.82rem;line-height:1.5;text-align:center;min-width:52px}
+.news-item h4{margin:0 0 4px;font-size:.97rem}
+.news-item p{margin:0;font-size:.86rem;color:var(--ink-3)}
+
+/* feature / stats */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,26px)}
+.feature{
+  background:var(--card);border-radius:var(--radius);padding:26px 24px;border:1px solid var(--line);
+  transition:box-shadow .22s,transform .22s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;margin-bottom:14px;font-size:1.05rem;
+}
+.feature h3{margin-bottom:8px}
+.feature p{color:var(--ink-3);font-size:.92rem;margin:0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,20px);counter-reset:st}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;
+  position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:st;content:"0" counter(st);
+  position:absolute;right:12px;top:6px;font-size:2.4rem;font-weight:900;color:#eef2fc;
+}
+.step h3{font-size:1rem;position:relative}
+.step p{font-size:.9rem;color:var(--ink-3);margin:0;position:relative}
+
+/* interaction panels */
+.interact{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,24px)}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  display:flex;flex-direction:column;gap:12px;
+}
+.panel-head{display:flex;align-items:center;gap:10px}
+.panel-head .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:none}
+.panel-head strong{font-size:1rem}
+.panel p{font-size:.9rem;color:var(--ink-3);margin:0}
+.act-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:auto}
+.act{
+  border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 14px;
+  font-size:.88rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .2s;display:inline-flex;align-items:center;gap:6px;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fde9ea;border-color:#f2b6ba;color:#c22f3b}
+.act.saved{background:var(--accent-soft);border-color:#f4c4a5;color:#c25512}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:10px;max-width:900px}
+details.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px;
+  transition:border-color .2s;
+}
+details.faq-item[open]{border-color:#c9d5f7}
+details.faq-item summary{
+  cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.1rem;flex:none}
+details.faq-item[open] summary::after{content:"－"}
+details.faq-item .ans{padding:0 0 16px;color:var(--ink-3);font-size:.93rem;margin:0}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#143382,#2c63c8);color:#fff;border-radius:20px;
+  padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:10px}
+.cta-band p{color:#cdd9f8;margin:0}
+.cta-band .cta-right{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+
+/* footer */
+.site-footer{background:#111a30;color:#c3cce4;padding:clamp(34px,5vw,58px) 0 22px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(18px,3vw,36px)}
+.site-footer h4{color:#fff;font-size:.96rem;margin-bottom:14px}
+.site-footer a{color:#c3cce4;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.site-footer p{font-size:.9rem;color:#9fadd0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.83rem;color:#8b99bd;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#141b2d;color:#fff;padding:11px 20px;border-radius:11px;font-size:.9rem;
+  font-weight:600;opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(30,79,216,.34);opacity:0;pointer-events:none;transition:all .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,26,48,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:18px;z-index:300;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--card);border-radius:18px;max-width:460px;width:100%;padding:26px 26px 22px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:8px}
+.modal p{font-size:.92rem;color:var(--ink-3)}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:14px 0 6px}
+.modal input,.modal select,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:var(--bg);outline:none;
+}
+.modal input:focus,.modal select:focus,.modal textarea:focus{border-color:var(--brand);background:#fff}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:32px}
+  .hero-card{max-width:620px}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .interact{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-band .cta-right{justify-content:flex-start}
+}
+@media (max-width:820px){
+  .nav-toggle{display:inline-block;order:3}
+  .header-actions{order:2}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:2px;padding:10px clamp(14px,4vw,28px) 16px;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 12px}
+  .header-inner{position:relative;flex-wrap:wrap;padding:8px 0}
+  .logo{order:1;flex:1 1 auto}
+  .search-box input{width:clamp(90px,26vw,150px)}
+}
+@media (max-width:640px){
+  .g-3,.g-2,.g-4,.feature-grid,.steps,.interact{grid-template-columns:1fr}
+  .search-box button{padding:6px 9px;font-size:.82rem}
+  .hero-cta .btn{flex:1 1 100%;text-align:center}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item time{text-align:left}
+  .to-top{right:14px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑光网网站首页">
+      <span class="logo-mark" aria-hidden="true">黑</span>
+      <span>黑光网网站</span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">平台简介</a>
+      <a href="#works">精选作品</a>
+      <a href="#news">行业资讯</a>
+      <a href="#photographers">摄影师入驻</a>
+      <a href="#guide">上手指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索人像、婚纱、商业摄影…" aria-label="输入搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">摄影作品 · 行业资讯 · 创作者连接</span>
+        <h1 id="heroTitle">黑光网网站：让每一张<em>好照片</em>都被看见</h1>
+        <p>黑光网网站是一个面向摄影师、摄影工作室与摄影爱好者的综合展示平台。我们围绕人像摄影、婚纱摄影、商业摄影、纪实与风光等方向，持续汇聚高质量的摄影作品与行业资讯，为创作者提供清晰的作品发布入口，也为观众提供便捷的浏览与检索体验。</p>
+        <div class="hero-cta">
+          <a class="btn btn-accent" href="#photographers">申请摄影师入驻</a>
+          <a class="btn btn-ghost" href="#works">浏览精选作品</a>
+        </div>
+        <div class="hero-metrics">
+          <div><strong>12,000+</strong><span>摄影师作品集</span></div>
+          <div><strong>86,000+</strong><span>精选摄影作品</span></div>
+          <div><strong>240+</strong><span>城市摄影师覆盖</span></div>
+          <div><strong>每日</strong><span>行业资讯更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80" alt="黑光网网站作品展示区中的人像摄影作品，模特在自然光下微笑" loading="lazy" width="900" height="675">
+        <figcaption>黑光网网站精选人像摄影作品 · 自然光环境下的情绪表达</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台简介</span>
+        <h2 id="aboutTitle">黑光网网站是什么样的平台</h2>
+        <p>我们相信，摄影的价值不只在于成像质量，更在于被准确理解与持续传播。黑光网网站从作品展示、资讯解读与创作者服务三条主线出发，构建一个可信、好用、更新及时的摄影内容平台。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">作</div>
+          <h3>作品展示体系</h3>
+          <p>每位注册摄影师都可以建立独立作品集，按主题、器材、拍摄场景分类整理。黑光网网站对作品标题、镜头参数与后期思路给出结构化字段，让观众看得懂画面，也让优秀作品更容易被检索到。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">讯</div>
+          <h3>行业资讯与点评</h3>
+          <p>从影展动态、器材发布到拍摄趋势，黑光网网站的资讯栏目每天保持更新。编辑团队会针对热门摄影事件给出简明点评，帮助从业者在信息过载的环境中快速抓住重点。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">连</div>
+          <h3>创作者连接服务</h3>
+          <p>平台为摄影工作室与客户之间提供清晰的沟通路径：作品浏览、风格筛选、预约沟通一站式完成。黑光网网站也支持摄影师之间的交流互评，让成长有迹可循。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选作品</span>
+        <h2 id="worksTitle">按题材筛选的黑光网网站精选摄影作品</h2>
+        <p>点击下方标签即可筛选对应题材。每个分类都收录了来自不同城市摄影师的真实创作方向，方便你快速找到所需参考风格。</p>
+      </div>
+
+      <div class="chips" id="chipBar" role="group" aria-label="作品题材筛选">
+        <button type="button" class="chip active" data-filter="all">全部</button>
+        <button type="button" class="chip" data-filter="portrait">人像摄影</button>
+        <button type="button" class="chip" data-filter="wedding">婚纱摄影</button>
+        <button type="button" class="chip" data-filter="commercial">商业摄影</button>
+        <button type="button" class="chip" data-filter="documentary">纪实摄影</button>
+        <button type="button" class="chip" data-filter="landscape">风光摄影</button>
+      </div>
+
+      <div class="grid g-3" id="workGrid">
+        <article class="card" data-cat="portrait" data-title="人像摄影 城市夜色 情绪人像">
+          <div class="card-media">
+            <span class="badge">人像摄影</span>
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="人像摄影作品中一位女性在窗边自然光下的侧脸特写" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <h3>窗边自然光人像</h3>
+            <p>利用清晨侧逆光塑造轮廓，降低对比度保留皮肤质感。黑光网网站点评：光影克制，情绪饱满。</p>
+            <div class="tags"><span class="tag">人像摄影</span><span class="tag">自然光</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wedding" data-title="婚纱摄影 海边 纪实婚纱">
+          <div class="card-media">
+            <span class="badge">婚纱摄影</span>
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="婚纱摄影作品中新人在海边逆光行走的抓拍画面" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <h3>海边逆光婚纱纪实</h3>
+            <p>放弃摆拍，以跟拍方式记录新人自然的互动节奏，海风与逆光共同构成呼吸感。属于黑光网网站热门的婚纱摄影方向。</p>
+            <div class="tags"><span class="tag">婚纱摄影</span><span class="tag">纪实抓拍</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="commercial" data-title="商业摄影 产品 静物布光">
+          <div class="card-media">
+            <span class="badge">商业摄影</span>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="商业摄影作品中的腕表静物，深色背景配柔和轮廓光" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <h3>腕表静物布光实验</h3>
+            <p>三灯布局配合柔光箱与黑旗，突出金属刻度的层次。商业摄影对细节的苛刻，也是黑光网网站内容质量的标准。</p>
+            <div class="tags"><span class="tag">商业摄影</span><span class="tag">静物布光</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="documentary" data-title="纪实摄影 街头 城市日常">
+          <div class="card-media">
+            <span class="badge">纪实摄影</span>
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=800&q=80" alt="纪实摄影作品中城市街道上行人的背影与光影交错" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <h3>清晨街道的三分钟</h3>
+            <p>在早高峰前记录街道的安静时刻，长焦压缩空间关系。纪实摄影的魅力在于不可重复的真实，这也是黑光网网站鼓励的创作态度。</p>
+            <div class="tags"><span class="tag">纪实摄影</span><span class="tag">街头</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="landscape" data-title="风光摄影 山景 长曝光">
+          <div class="card-media">
+            <span class="badge">风光摄影</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="风光摄影作品中晨雾笼罩的山峦与柔和天光" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <h3>雾中山脊长曝光</h3>
+            <p>三十秒曝光柔化云层流动，山脊线条仍然清晰。风光摄影需要耐心，黑光网网站愿意为这类慢创作留出展示空间。</p>
+            <div class="tags"><span class="tag">风光摄影</span><span class="tag">长曝光</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait" data-title="人像摄影 棚拍 硬光造型">
+          <div class="card-media">
+            <span class="badge">人像摄影</span>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="棚拍人像作品中模特在硬光下的面部轮廓与表情" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <h3>棚拍硬光造型人像</h3>
+            <p>单灯加格栅制造明确投影，强化面部结构。人像摄影中光位的一次调整，往往决定整组作品的性格。</p>
+            <div class="tags"><span class="tag">人像摄影</span><span class="tag">棚拍</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，换个题材标签试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业资讯</span>
+        <h2 id="newsTitle">黑光网网站摄影行业观察与动态</h2>
+        <p>资讯栏目聚焦摄影行业的变化：创作趋势、器材更新、展会动态与摄影师职业发展，用简明的方式呈现值得关注的信息。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1000&q=80" alt="摄影行业资讯配图，摄影师在户外使用相机拍摄" loading="lazy" width="1000" height="563">
+          <div class="inner">
+            <div class="tags" style="margin-bottom:10px"><span class="tag">行业观察</span><span class="tag">2026 冬季</span></div>
+            <h3>2026 冬季人像摄影风向：自然光与留白的回归</h3>
+            <p>进入冬季，黑光网网站编辑团队整理了本季活跃摄影师的作品样本，发现两个明显趋势：一是自然光的使用比例继续上升，摄影师更愿意等待合适的时间窗口，而不是依赖复杂布光；二是画面留白比例增加，主体在构图中的占比下降，情绪表达从"堆叠元素"转向"减少干扰"。</p>
+            <p>与此同时，后期思路也在变化。过度锐化与高饱和的处理减少，取而代之的是克制的影调控制和更真实的肤质还原。对于刚入门的摄影爱好者而言，这意味着设备门槛在降低，而对光线判断力与时机构图能力的要求在提高。黑光网网站将持续跟踪这一变化，并在作品推荐中给予更多曝光。</p>
+          </div>
+        </article>
+
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-11-28">11-28</time>
+            <div>
+              <h4>婚纱摄影预约周期缩短，工作室转向小团队模式</h4>
+              <p>多地工作室调整档期策略，强调沟通效率与成片交付速度。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-20">11-20</time>
+            <div>
+              <h4>商业摄影后期共享流程成为新选择</h4>
+              <p>品牌方与摄影师之间的素材交接方式更加规范，协作效率提升。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-12">11-12</time>
+            <div>
+              <h4>街头纪实摄影展在城市美术馆开幕</h4>
+              <p>展览以"日常的三分钟"为主题，收录多个城市的街头影像。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-05">11-05</time>
+            <div>
+              <h4>风光摄影长曝光器材搭配经验汇总</h4>
+              <p>滤镜、云台与稳定支撑的选择逻辑，是户外创作的基础功课。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-27">10-27</time>
+            <div>
+              <h4>摄影师个人作品集的结构化整理方法</h4>
+              <p>按主题分类、控制数量、突出风格一致性，是作品集被记住的关键。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white" id="photographers" aria-labelledby="phTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">摄影师入驻</span>
+        <h2 id="phTitle">加入黑光网网站，建立你的专业作品主页</h2>
+        <p>无论你是独立摄影师、摄影工作室，还是刚起步的摄影爱好者，都可以在黑光网网站找到合适的展示方式。入驻流程简单清晰，审核通过后即可发布作品。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>提交基础资料</h3>
+          <p>填写擅长题材、所在城市与代表作品，三项信息即可完成初步申报。题材可多选，方便被对应需求的浏览者发现。</p>
+        </article>
+        <article class="step">
+          <h3>作品审核</h3>
+          <p>黑光网网站编辑团队会在三个工作日内完成审核，关注画面原创性、完成度与信息完整性，也会给出具体的改进建议。</p>
+        </article>
+        <article class="step">
+          <h3>完善作品集</h3>
+          <p>审核通过后进入个人后台，按主题建立作品集，补充拍摄参数与创作说明，让每一组照片都有清晰上下文。</p>
+        </article>
+        <article class="step">
+          <h3>持续获得曝光</h3>
+          <p>优质作品将进入首页推荐与题材榜单，被更多同好与客户看到。持续更新，是作品集保持活力的最好方式。</p>
+        </article>
+      </div>
+
+      <div class="interact" style="margin-top:clamp(26px,4vw,44px)">
+        <article class="panel">
+          <div class="panel-head"><span class="dot" aria-hidden="true"></span><strong>喜欢这组作品集？</strong></div>
+          <p>为黑光网网站推荐的精选作品集点个赞，你的反馈会影响下一次的推荐排序。</p>
+          <div class="act-row">
+            <button type="button" class="act" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">1286</span></button>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><span class="dot" aria-hidden="true"></span><strong>收藏后随时回看</strong></div>
+          <p>收藏状态会保存在当前浏览器中，方便你稍后继续浏览同一批摄影作品。</p>
+          <div class="act-row">
+            <button type="button" class="act" id="saveBtn" aria-pressed="false">☆ 收藏作品集</button>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><span class="dot" aria-hidden="true"></span><strong>分享给同行</strong></div>
+          <p>复制链接或生成一段分享提示，把黑光网网站上的好作品推荐给更多摄影朋友。</p>
+          <div class="act-row">
+            <button type="button" class="act" id="copyBtn">🔗 复制链接</button>
+            <button type="button" class="act" id="shareBtn">↗ 分享提示</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">上手指南</span>
+        <h2 id="guideTitle">第一次使用黑光网网站的浏览建议</h2>
+        <p>为了让浏览更高效，我们整理了一些实用建议。它们来自编辑团队的日常经验，也来自大量摄影师的真实反馈。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>先确定题材，再看作品</h3>
+          <p>摄影作品的信息密度很高，漫无目的地浏览容易疲劳。建议先通过题材标签锁定人像摄影、婚纱摄影、商业摄影或纪实摄影，再横向比较同一题材下的不同表达方式。这样更容易形成自己的判断标准。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>关注光线而不是参数</h3>
+          <p>参数可以复制，光线判断难以复制。观看作品时，试着先描述光源方向、软硬与时段，再看摄影师使用的镜头与光圈。黑光网网站在作品说明中保留光线信息，正是希望帮助观众建立这种观察习惯。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>用搜索框快速定位</h3>
+          <p>顶部搜索框支持按题材、场景与风格关键词检索当前展出的作品。输入“海边”“棚拍”“静物”等词即可即时过滤，若没有匹配结果，页面会给出明确提示，而不是停留在空白状态。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">4</div>
+          <h3>持续跟进资讯栏目</h3>
+          <p>行业资讯栏目每周更新，涵盖创作趋势、器材动态与职业发展话题。把黑光网网站的资讯作为阅读习惯之一，有助于把握摄影行业正在发生的变化，也能为选题与拍摄计划提供参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于黑光网网站的问答</h2>
+        <p>以下是浏览者与摄影师最常提出的问题。点击标题即可展开查看，再次点击可收起。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>黑光网网站的作品都是原创吗？</summary>
+          <p class="ans">平台要求上传者对所发布作品拥有合法权利，并在审核环节核对原创说明。对于署名争议或不实信息，我们提供反馈入口，核实后会及时下架处理。</p>
+        </details>
+        <details class="faq-item">
+          <summary>入驻黑光网网站需要付费吗？</summary>
+          <p class="ans">基础入驻与作品发布不收取费用。平台主要依靠品牌合作与增值服务维持运营，不会对普通浏览者设置内容门槛，也不会对新人摄影师设置额外限制。</p>
+        </details>
+        <details class="faq-item">
+          <summary>摄影爱好者可以发布作品吗？</summary>
+          <p class="ans">可以。黑光网网站既欢迎职业摄影师，也欢迎持续创作的摄影爱好者。审核关注的是作品完成度与信息完整性，而不是职业身份本身。</p>
+        </details>
+        <details class="faq-item">
+          <summary>作品集的更新频率有要求吗？</summary>
+          <p class="ans">没有硬性要求。我们建议每季度至少更新一组新作，保持作品集的时间线索清晰。长期不更新的作品集不会下架，但在推荐位中会自然降低权重。</p>
+        </details>
+        <details class="faq-item">
+          <summary>如何联系感兴趣的摄影师？</summary>
+          <p class="ans">摄影师公开联系方式的，可以在其主页直接查看；未公开的，可通过平台留言功能提交需求，由摄影师自行决定是否回应，平台不介入具体沟通细节。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">用一组作品，讲述你的摄影观</h2>
+          <p>黑光网网站期待更多认真拍照的人加入。无论你偏爱克制的自然光，还是痴迷复杂的布光方案，这里都有足够的位置容纳你的表达。</p>
+        </div>
+        <div class="cta-right">
+          <button class="btn btn-accent" id="applyBtn">立即申请入驻</button>
+          <a class="btn btn-ghost" href="#works">再看一遍作品</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>黑光网网站</h4>
+        <p>黑光网网站是面向摄影师与摄影爱好者的作品展示与行业资讯平台，覆盖人像摄影、婚纱摄影、商业摄影、纪实与风光等创作方向，致力于让优质摄影内容被看见、被理解、被持续传播。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#guide">上手指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作者服务</h4>
+        <ul>
+          <li><a href="#photographers">摄影师入驻</a></li>
+          <li><a href="#photographers">作品集搭建</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#faq">审核说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材导航</h4>
+        <ul>
+          <li><a href="#works">人像摄影</a></li>
+          <li><a href="#works">婚纱摄影</a></li>
+          <li><a href="#works">商业摄影</a></li>
+          <li><a href="#works">风光摄影</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑光网网站 · 摄影作品展示与行业资讯平台</span>
+      <span>内容更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">申请入驻黑光网网站</h3>
+    <p>请填写基础资料，编辑团队会在三个工作日内通过短信或邮件回复审核结果。</p>
+    <label for="fName">摄影师昵称</label>
+    <input type="text" id="fName" placeholder="例如：林岸摄影">
+    <label for="fCat">擅长题材</label>
+    <select id="fCat">
+      <option>人像摄影</option>
+      <option>婚纱摄影</option>
+      <option>商业摄影</option>
+      <option>纪实摄影</option>
+      <option>风光摄影</option>
+    </select>
+    <label for="fNote">创作方向简述</label>
+    <textarea id="fNote" rows="3" placeholder="用一两句话描述你的拍摄风格与代表作品"></textarea>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-ghost" id="modalCancel">取消</button>
+      <button type="button" class="btn btn-primary" id="modalSubmit">提交申请</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 题材标签筛选 */
+  var chips = document.querySelectorAll('#chipBar .chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var ok = (currentFilter === 'all') || (cat === currentFilter);
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    if(!kw){
+      showToast('请输入关键词，例如：人像、婚纱、商业摄影');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var ok = text.indexOf(kw) > -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    if(visible > 0){
+      showToast('已为“' + searchInput.value.trim() + '”找到 ' + visible + ' 组作品');
+      document.getElementById('works').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('暂未找到匹配作品，可尝试其他关键词');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch();
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      currentFilter = 'all';
+      chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-filter') === 'all'); });
+      applyFilter();
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCountEl = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCountEl.textContent = liked ? baseLikes + 1 : baseLikes;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已点赞 ' : '♡ 点赞 ';
+    showToast(liked ? '感谢点赞，已记录你的偏好' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  try{ saved = localStorage.getItem('hg_saved') === '1'; }catch(err){}
+  function renderSave(){
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏作品集' : '☆ 收藏作品集';
+  }
+  renderSave();
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    try{ localStorage.setItem('hg_saved', saved ? '1' : '0'); }catch(err){}
+    renderSave();
+    showToast(saved ? '已收藏，可在当前浏览器中随时回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给同行');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快去分享给同行'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '黑光网网站 · 精选摄影作品',
+        text: '这组摄影作品值得一看，来自黑光网网站的精选推荐。',
+        url: window.location.href
+      }).then(function(){ showToast('感谢分享'); }, function(){ smoothToast(); });
+    }else{
+      smoothToast();
+    }
+  });
+  function smoothToast(){
+    showToast('分享提示：复制本页链接，发送给你的摄影搭档吧');
+  }
+
+  /* 入驻弹窗 */
+  var mask = document.getElementById('modalMask');
+  var applyBtn = document.getElementById('applyBtn');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSubmit = document.getElementById('modalSubmit');
+  applyBtn.addEventListener('click', function(){
+    mask.classList.add('open');
+    setTimeout(function(){ document.getElementById('fName').focus(); }, 60);
+  });
+  modalCancel.addEventListener('click', function(){
+    mask.classList.remove('open');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('open')) mask.classList.remove('open');
+  });
+  modalSubmit.addEventListener('click', function(){
+    var name = document.getElementById('fName').value.trim();
+    if(!name){
+      showToast('请先填写摄影师昵称');
+      return;
+    }
+    mask.classList.remove('open');
+    showToast('申请已提交，编辑团队将尽快与你联系');
+    document.getElementById('fName').value = '';
+    document.getElementById('fNote').value = '';
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    toTop.classList.toggle('show', y > 480);
+    var idx = -1;
+    for(var i = 0; i < sections.length; i++){
+      if(sections[i] && sections[i].offsetTop - 120 <= y) idx = i;
+    }
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
